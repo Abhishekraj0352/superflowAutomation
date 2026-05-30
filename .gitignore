@@ -5,3 +5,12 @@ playwright-report/
 test-results/
 *.log
 .DS_Store
+
+# Authentication and sensitive files
+auth.json
+*.auth.json
+storage-state.json
+*.storage-state.json
+
+# Playwright MCP logs and snapshots (may contain sensitive data)
+.playwright-mcp/
