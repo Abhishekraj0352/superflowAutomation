@@ -1,0 +1,24 @@
+{
+  "name": "pw-automation-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright TypeScript monorepo — shared framework + isolated app packages",
+  "workspaces": [
+    "packages/framework",
+    "packages/app-saucedemo",
+    "packages/app-theinternet",
+    "packages/app-superflow"
+  ],
+  "scripts": {
+    "install:browsers": "npx playwright install chromium firefox",
+    "test:all": "npm run test --workspace=packages/app-saucedemo && npm run test --workspace=packages/app-theinternet",
+    "test:saucedemo": "npm run test --workspace=packages/app-saucedemo",
+    "test:theinternet": "npm run test --workspace=packages/app-theinternet",
+    "test:superflow": "npm run test --workspace=packages/app-superflow",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}

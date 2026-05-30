@@ -1,0 +1,22 @@
+{
+  "name": "@pw-mono/app-theinternet",
+  "version": "1.0.0",
+  "description": "The Internet (Heroku) smoke tests — uses @pw-mono/framework",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@pw-mono/framework": "*"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.12.0",
+    "dotenv": "^16.4.5",
+    "typescript": "^5.4.0"
+  }
+}

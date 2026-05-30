@@ -1,0 +1,12 @@
+{
+  "heading": "Ask anything about your agency's client projects",
+  "description": "Get insights about client feedback, team activity, and common issues across your workspace.",
+  "newChatButton": "New Chat",
+  "chatInputPlaceholder": "Ask AI about your workspace data...",
+  "suggestions": [
+    "Who reviews our team's work on client projects?",
+    "What are the top issues clients report?",
+    "What are the top issues our team members report?",
+    "What are the top reasons clients request changes?"
+  ]
+}

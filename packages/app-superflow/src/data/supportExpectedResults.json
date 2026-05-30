@@ -1,0 +1,12 @@
+{
+  "messengerLabel": "Intercom messenger",
+  "messagesHeading": "Messages",
+  "tabs": {
+    "home": "Home",
+    "messages": "Messages",
+    "help": "Help"
+  },
+  "noRecentConversations": "No recent conversations",
+  "sendUsAMessage": "Send us a message",
+  "conversationHistoryNotice": "Showing your conversations from the past 14 days"
+}

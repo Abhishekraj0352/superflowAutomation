@@ -1,0 +1,69 @@
+{
+  "heading": "Analytics",
+  "dateRange": "Last 7 Days",
+  "tabs": {
+    "overview": {
+      "name": "Overview",
+      "statusGraphLabel": "Status Graph",
+      "labels": [
+        "Overview",
+        "This is analytics for data from March 1, 2026. For old data view",
+        "Past Tab",
+        "Status Graph",
+        "Comments Added",
+        "Comments Resolved",
+        "Median Response Time",
+        "P90 Response Time",
+        "ResolutionTime",
+        "Average Time",
+        "Median Time",
+        "Fastest",
+        "Slowest",
+        "P90 Resolution",
+        "Top Projects by Tasks",
+        "orangutan_1600x1000_279157.jpg",
+        "1 Open",
+        "/ 0 In Progress"
+      ]
+    },
+    "forMe": {
+      "name": "For me",
+      "labels": [
+        "For me",
+        "Comments Added",
+        "Comments Resolved",
+        "Median Response Time",
+        "P90 Response Time",
+        "ResolutionTime",
+        "Average Time",
+        "Median Time",
+        "Fastest",
+        "Slowest",
+        "P90 Resolution",
+        "Top Projects by Pending Tasks",
+        "orangutan_1600x1000_279157.jpg",
+        "1 Open",
+        "/ 0 In Progress",
+        "Awaiting your response",
+        "No awaiting responses"
+      ]
+    },
+    "people": {
+      "name": "People",
+      "labels": [
+        "People",
+        "People by Resolution Time",
+        "No resolution trend data available",
+        "Pending Tasks",
+        "Top 25 People",
+        "No pending tasks found",
+        "Fastest Resolution Time",
+        "No resolver data found"
+      ]
+    },
+    "pastData": {
+      "name": "Past Data",
+      "noPastDataMessage": "No past data analytics available yet. Data may still be processing."
+    }
+  }
+}

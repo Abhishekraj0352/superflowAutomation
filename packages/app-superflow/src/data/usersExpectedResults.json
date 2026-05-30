@@ -1,0 +1,27 @@
+{
+  "heading": "Users",
+  "inviteButtonText": "Invite Users",
+  "searchPlaceholder": "Search users...",
+  "infoNote": "To tag team users in a project, add them explicitly to the project",
+  "tabs": {
+    "teamUsers": {
+      "name": "Team Users",
+      "count": "1"
+    },
+    "guests": {
+      "name": "Guests",
+      "count": "1"
+    },
+    "invited": {
+      "name": "Invited",
+      "count": "0",
+      "emptyMessage": "No pending invitations"
+    }
+  },
+  "teamUser": {
+    "name": "Abhishek kr",
+    "email": "abhishekraj0352@gmail.com",
+    "tags": ["You", "Workspace Owner"],
+    "assets": "All Assets"
+  }
+}

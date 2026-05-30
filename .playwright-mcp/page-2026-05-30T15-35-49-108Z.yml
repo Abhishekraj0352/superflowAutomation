@@ -1,0 +1,6 @@
+- generic [active]:
+  - generic:
+    - main:
+      - generic:
+        - generic:
+          - img "loading"

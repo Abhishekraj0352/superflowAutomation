@@ -1,0 +1,22 @@
+{
+  "appName": "Superflow",
+  "workspaceName": "Abhishek kr's Workspace",
+  "userName": "Abhishek kr",
+  "navigationItems": ["Home", "Analytics", "Agents", "Ask AI", "Users", "Settings"],
+  "supportLabel": "Support",
+  "slackLabel": "Join Slack",
+  "jumpToProjectPlaceholder": "Jump to project...",
+  "home": {
+    "heading": "Projects",
+    "projectName": "orangutan_1600x1000_279157.jpg"
+  },
+  "nudge": {
+    "heading": "Be 10X faster with Premium plans",
+    "expandedItems": ["Unlimited Projects", "Get Seed Mode Integration", "Upgrade Now"],
+    "upgradeButtonText": "Upgrade Now"
+  },
+  "profile": {
+    "displayName": "Abhishek kr",
+    "signOutText": "Sign Out"
+  }
+}
