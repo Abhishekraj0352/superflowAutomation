@@ -1,0 +1,19 @@
+{
+  "users": {
+    "validUser": {
+      "email": "test@dualentry.com",
+      "password": "testPassword123"
+    },
+    "invalidUser": {
+      "email": "invalid@test.com",
+      "password": "wrongPassword"
+    }
+  },
+  "testEntries": {
+    "sampleEntry": {
+      "description": "Test Transaction",
+      "amount": 100.00,
+      "category": "Testing"
+    }
+  }
+}
